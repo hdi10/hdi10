@@ -1,11 +1,3 @@
-> **„[...] Nur vom Ich aus und seiner weiterwirkenden Entscheidung lässt sich über das Ich hinauswachsen, kein objektives Gehäuse fasst uns, wir müssen unser Haus selbst bauen.“**  
-> — Theodor W. Adorno, ca. 1923, zit. in *Trauer und Trost der Musik* (Phaïdra‑Archiv, Univ. Wien)
-> 
-> **"[...] Only from the self and its continuing decision can one grow beyond the self; no objective shell can contain us, we must build our own house."**  
-> — Theodor W. Adorno, c. 1923, quoted in *Mourning and Consolation of Music* (Phaïdra Archive, University of Vienna)
-
-[![GitHub hdi10](https://img.shields.io/github/followers/hdi10?label=Follow&style=social)](https://github.com/hdi10)
----
 # ![About me](assets/aboutme.png)
 
 ## hdi10
@@ -59,7 +51,7 @@ Currently developing products and services in:
 ---
 
 # ![Highlight Projects](assets/highlights.png)
-- **Printzone24** – Microservice-based print shop platform with Spring Boot & PostgreSQL  
+- **MicroPython Scripting** – Microcontroller Ecosystem with Telegram, Node-Red, Mqtt and Deep Sleep States  
 - **BeatLog** – Spotify analytics service with OAuth2, Elasticsearch & Android App  
-- **Godot SandStorm** – C# sandbox game with multiple materials and physics interactions  
+- **Design Pattern** – My collection of fragments for reuse
 
