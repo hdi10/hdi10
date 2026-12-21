@@ -11,7 +11,7 @@
   <a href="https://zelkulon.com/en/promotionalvideo"><img alt="AI promo videos" src="https://img.shields.io/badge/AI%20promo%20videos-C4009F?style=for-the-badge"></a>
 </p>
 
-<img src="assets/aboutme.png" alt="About me" height="72">
+<h2><img src="assets/aboutme.png" alt="About me" height="72"></h2>
 
 I'm the founder of [Zelkulon UG (haftungsbeschränkt)](https://zelkulon.com/en) in Berlin, with a B.Sc. in Applied Computer Science and an ISTQB Foundation Level 4.0 certification. I build software, and I test it like someone who has to maintain it.
 
@@ -22,7 +22,7 @@ I'm the founder of [Zelkulon UG (haftungsbeschränkt)](https://zelkulon.com/en) 
 
 After hours I wire up microcontrollers: MicroPython, MQTT, Node-RED and e-paper displays.
 
-<img src="assets/techstack.png" alt="Tech stack" height="80">
+<h2><img src="assets/techstack.png" alt="Tech stack" height="80"></h2>
 
 **Backend**
 
@@ -63,7 +63,7 @@ After hours I wire up microcontrollers: MicroPython, MQTT, Node-RED and e-paper 
   <img alt="Node-RED" src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white">
 </p>
 
-<img src="assets/highlights.png" alt="Highlights" height="84">
+<h2><img src="assets/highlights.png" alt="Highlights" height="84"></h2>
 
 - **[Entwurfsmuster](https://github.com/hdi10/entwurfsmuster)**: my collection of Gang of Four design patterns in Java, ready for reuse
 - **[uPyTelegramEDisplay](https://github.com/hdi10/uPyTelegramEDisplay)**: an e-paper display controlled through Telegram, written in MicroPython
